@@ -1,0 +1,3 @@
+# Database Comparison Reflection
+
+PostgreSQL felt easiest for storing the student record because its table structure, column names, primary key, and `NOT NULL` constraint made the data clear and organized. The structure was defined upfront in PostgreSQL when the `students` table was created with `id`, `name`, and `level` columns. Redis allowed a value to be inserted without defining a table or schema first, although the data was limited to a key and its value. MongoDB also allowed data to be inserted without a traditional predefined table structure, and it was convenient for storing the student’s list of interests inside the same document.
